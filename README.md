@@ -6,6 +6,8 @@ How we use LLMs can be sorted into categories. When categorized, LLM disclosures
 
 LLM(0) represents a purely human made project with increasing numbers corresponding to more autonomous use.
 
+> Another similar system is of AI disclosure (0RWX) is described [in this video](https://youtu.be/E6-1u_savRs)
+
 ## Why?
 
 Disclosing and labeling LLM use stands to communicate the following properties: 
